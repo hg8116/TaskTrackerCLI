@@ -2,6 +2,6 @@
 import { startTui } from "./tui/index.js";
 import { runCli } from "./cli/index.js";
 if (process.argv.includes('--ui'))
-    startTui();
+  startTui();
 else
-    runCli(process.argv);
+  runCli(process.argv);
